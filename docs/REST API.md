@@ -1,6 +1,9 @@
 ### Risorse API — Honkai: Star Rail
 
-* **Immagini e Assets:** `https://vizualabstract.github.io/StarRailStaticAPI/assets`
+* **Documentazione API REST:**
+  *  [StarRailStaticAPI](https://vizualabstract.github.io/StarRailStaticAPI/)
+* **Immagini e Assets:**
+  *  `https://vizualabstract.github.io/StarRailStaticAPI/assets` + `seconda parte link (con id e cosa si cerca)`
 * **Personaggi:**
   * [Dati generali](https://vizualabstract.github.io/StarRailStaticAPI/db/en/characters.json)
   * [Statistiche e promozioni](https://vizualabstract.github.io/StarRailStaticAPI/db/en/character_promotions.json)
