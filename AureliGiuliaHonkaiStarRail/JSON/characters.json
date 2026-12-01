@@ -1,0 +1,102 @@
+{
+  "1001": {
+    "id": "1001",
+    "name": "March 7th",
+    "rarity": 4,
+    "path": "Knight",
+    "element": "Ice",
+    "icon": "icon/character/1001.png",
+    "preview": "image/character_preview/1001.png",
+    "portrait": "image/character_portrait/1001.png"
+  },
+  "1002": {
+    "id": "1002",
+    "name": "Dan Heng",
+    "rarity": 4,
+    "path": "Rogue",
+    "element": "Wind",
+    "icon": "icon/character/1002.png",
+    "preview": "image/character_preview/1002.png",
+    "portrait": "image/character_portrait/1002.png"
+  },
+  "1003": {
+    "id": "1003",
+    "name": "Himeko",
+    "rarity": 5,
+    "path": "Mage",
+    "element": "Fire",
+    "icon": "icon/character/1003.png",
+    "preview": "image/character_preview/1003.png",
+    "portrait": "image/character_portrait/1003.png"
+  },
+  "1005": {
+    "id": "1005",
+    "name": "Kafka",
+    "rarity": 5,
+    "path": "Warlock",
+    "element": "Thunder",
+    "icon": "icon/character/1005.png",
+    "preview": "image/character_preview/1005.png",
+    "portrait": "image/character_portrait/1005.png"
+  },
+  "1008": {
+    "id": "1008",
+    "name": "Arlan",
+    "rarity": 4,
+    "path": "Warrior",
+    "element": "Thunder",
+    "icon": "icon/character/1008.png",
+    "preview": "image/character_preview/1008.png",
+    "portrait": "image/character_portrait/1008.png"
+  },
+  "1009": {
+    "id": "1009",
+    "name": "Asta",
+    "rarity": 4,
+    "path": "Shaman",
+    "element": "Fire",
+    "icon": "icon/character/1009.png",
+    "preview": "image/character_preview/1009.png",
+    "portrait": "image/character_portrait/1009.png"
+  },
+  "1105": {
+    "id": "1105",
+    "name": "Natasha",
+    "rarity": 4,
+    "path": "Priest",
+    "element": "Physical",
+    "icon": "icon/character/1105.png",
+    "preview": "image/character_preview/1105.png",
+    "portrait": "image/character_portrait/1105.png"
+  },
+  "1106": {
+    "id": "1106",
+    "name": "Pela",
+    "rarity": 4,
+    "path": "Warlock",
+    "element": "Ice",
+    "icon": "icon/character/1106.png",
+    "preview": "image/character_preview/1106.png",
+    "portrait": "image/character_portrait/1106.png"
+  },
+  "1201": {
+    "id": "1201",
+    "name": "Qingque",
+    "rarity": 4,
+    "path": "Mage",
+    "element": "Quantum",
+    "icon": "icon/character/1201.png",
+    "preview": "image/character_preview/1201.png",
+    "portrait": "image/character_portrait/1201.png"
+  },
+  "1207": {
+    "id": "1207",
+    "name": "Yukong",
+    "rarity": 4,
+    "path": "Shaman",
+    "element": "Imaginary",
+    "icon": "icon/character/1207.png",
+    "preview": "image/character_preview/1207.png",
+    "portrait": "image/character_portrait/1207.png"
+  }
+}

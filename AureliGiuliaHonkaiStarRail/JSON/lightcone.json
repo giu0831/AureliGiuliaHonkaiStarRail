@@ -1,0 +1,83 @@
+{
+  "21000": {
+    "id": "21000",
+    "name": "Post-Op Conversation",
+    "rarity": 4,
+    "path": "Priest",
+    "icon": "icon/light_cone/21000.png",
+    "preview": "image/light_cone_preview/21000.png",
+    "portrait": "image/light_cone_portrait/21000.png"
+  },
+  "21001": {
+    "id": "21001",
+    "name": "Good Night and Sleep Well",
+    "rarity": 4,
+    "path": "Warlock",
+    "icon": "icon/light_cone/21001.png",
+    "preview": "image/light_cone_preview/21001.png",
+    "portrait": "image/light_cone_portrait/21001.png"
+  },
+  "21002": {
+    "id": "21002",
+    "name": "Day One of My New Life",
+    "rarity": 4,
+    "path": "Knight",
+    "icon": "icon/light_cone/21002.png",
+    "preview": "image/light_cone_preview/21002.png",
+    "portrait": "image/light_cone_portrait/21002.png"
+  },
+  "21003": {
+    "id": "21003",
+    "name": "Only Silence Remains",
+    "rarity": 4,
+    "path": "Rogue",
+    "icon": "icon/light_cone/21003.png",
+    "preview": "image/light_cone_preview/21003.png",
+    "portrait": "image/light_cone_portrait/21003.png"
+  },
+  "21004": {
+    "id": "21004",
+    "name": "Memories of the Past",
+    "rarity": 4,
+    "path": "Shaman",
+    "icon": "icon/light_cone/21004.png",
+    "preview": "image/light_cone_preview/21004.png",
+    "portrait": "image/light_cone_portrait/21004.png"
+  },
+  "21006": {
+    "id": "21006",
+    "name": "The Seriousness of Breakfast",
+    "rarity": 4,
+    "path": "Mage",
+    "icon": "icon/light_cone/21006.png",
+    "preview": "image/light_cone_preview/21006.png",
+    "portrait": "image/light_cone_portrait/21006.png"
+  },
+  "21009": {
+    "id": "21009",
+    "name": "A Secret Vow",
+    "rarity": 4,
+    "path": "Warrior",
+    "icon": "icon/light_cone/21009.png",
+    "preview": "image/light_cone_preview/21009.png",
+    "portrait": "image/light_cone_portrait/21009.png"
+  },
+  "23000": {
+    "id": "23000",
+    "name": "Night on the Milky Way",
+    "rarity": 5,
+    "path": "Mage",
+    "icon": "icon/light_cone/23000.png",
+    "preview": "image/light_cone_preview/23000.png",
+    "portrait": "image/light_cone_portrait/23000.png"
+  },
+  "23006": {
+    "id": "23006",
+    "name": "Patience Is All You Need",
+    "rarity": 5,
+    "path": "Warlock",
+    "icon": "icon/light_cone/23006.png",
+    "preview": "image/light_cone_preview/23006.png",
+    "portrait": "image/light_cone_portrait/23006.png"
+  }
+}
